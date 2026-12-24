@@ -61,6 +61,9 @@
 }
 .betreiberzeile .betreiberzeile-innen .betreiberzeile-ruecklink:hover { text-decoration: underline; }
 .betreiberzeile .betreiberzeile-rose {
+  /* Ausdrücklich, weil der Reset von Tailwind jedes svg zum Block macht und
+     die Rose dann über dem Namen steht statt davor. */
+  display: inline-block;
   width: 0.875rem;
   height: 0.875rem;
   margin-right: 0.375rem;

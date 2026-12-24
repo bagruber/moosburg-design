@@ -65,8 +65,14 @@ JavaScript im ersten Bild und läuft auf GitHub Pages wie auf moosburg.eu.
 **Einbau ohne Build-Step:** ein Skript setzt die Teilstücke zwischen Markern
 ein (`<!-- kanon:betreiberzeile -->` bis `<!-- /kanon:betreiberzeile -->`,
 ebenso `fusszeile`) und legt `bausteine.css` als erzeugte Kopie mit
-Herkunftskopf ab. Vorlage: `moosburg-eu/scripts/hole-kanon.mjs`. Der Einbau
-in die Vite-Projekte steht noch aus.
+Herkunftskopf ab. Vorlage: `moosburg-eu/scripts/hole-kanon.mjs`.
+
+**Einbau in Vite-Projekte** (ab `v0.4.1`, das den Ordner exportiert): die
+Teilstücke als Rohtext importieren
+(`moosburg-design/bausteine/betreiberzeile.html?raw`) und in Seitenrahmen und
+Fuß setzen, `bausteine.css` nach dem eigenen Stylesheet importieren. Die Zeile
+gehört hinter den Sprunglink, damit der das erste fokussierbare Element bleibt.
+Vorlage: `datahub/src/components/Layout.tsx` und `Footer.tsx`.
 
 **Anpassen, ohne zu kopieren:** Farben, Schrift und Flucht laufen über
 Variablen, die ein Projekt an einem Vorfahren setzt. Ohne Angabe gelten die
