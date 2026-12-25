@@ -92,6 +92,14 @@
   .betreiberzeile .betreiberzeile-rose { margin-right: 0; }
 }
 
+/* Kurz: für Werkzeuge, die den Bildschirm füllen und nicht scrollen (die
+   Karten). Dort läuft die Zeile nie weg und kostet schmal dauerhaft zwei
+   Zeilen Höhe. Schmal bleiben deshalb nur Rose und Satz; die Verweise muss
+   das Projekt dann an anderer Stelle anbieten, etwa in seinem Panel. */
+@media (max-width: 40rem) {
+  .betreiberzeile--kurz .betreiberzeile-wege { display: none; }
+}
+
 /* Ohne Rücklink: für Projekte, die nicht zur Familien-Navigation gehören
    und eigene Farben tragen. Der Satz und die beiden Verweise bleiben. */
 .betreiberzeile--ohne-ruecklink .betreiberzeile-innen .betreiberzeile-ruecklink { display: none; }

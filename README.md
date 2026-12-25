@@ -91,6 +91,11 @@ Tokens, ohne Tokens feste Werte.
 | `--fusszeile-linie` | Haarlinie über der Zeile | halbtransparentes Grau |
 | `--fusszeile-schrift` | Schrift der Zeile | `font-sans` |
 
+Die Klasse `betreiberzeile--kurz` (ab `v0.4.2`) lässt schmal nur Rose und Satz
+stehen. Sie ist für Werkzeuge gedacht, die den Bildschirm füllen und nicht
+scrollen; die Verweise auf moosburg.de und „Wer dahintersteht“ gehören dann ins
+Panel des Projekts. Eingesetzt auf den drei Karten.
+
 Die Klasse `betreiberzeile--ohne-ruecklink` blendet Rose und Namen aus. Sie
 ist für das Sitzungstool gedacht, das nicht zur Familien-Navigation gehört,
 und bisher nirgends eingesetzt.
